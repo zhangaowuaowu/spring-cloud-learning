@@ -10,7 +10,9 @@ spring:
     name: gateway
   cloud:
     nacos:
-      server-addr: nacos:8848 # nacos地址
+      server-addr: 127.0.0.1:8081 # nacos地址
+      discovery:
+        ip: 127.0.0.1
     gateway:
       routes:
         - id: user-service # 路由标示，必须唯一
