@@ -13,7 +13,6 @@ spring:
       server-addr: 127.0.0.1:8081 # nacos服务地址
       discovery:
         ip: 127.0.0.1
-        port: 8082
 #        namespace: 4d6ce343-9e1b-44df-a90f-2cf2b6b3d177 # dev环境
 #        ephemeral: false # 是否是临时实例
 mybatis:
